@@ -1,0 +1,30 @@
+{
+    "name": "cron-job-app",
+    "version": "1.0.0",
+    "description": "Node.js cron job that runs every 30 seconds",
+    "main": "dist/index.js",
+    "scripts": {
+      "dev": "nodemon --exec ts-node src/index.ts",
+      "build": "tsc",
+      "start": "node dist/index.js",
+      "clean": "rm -rf dist"
+    },
+    "keywords": ["cron", "nodejs", "typescript"],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+      "axios": "^1.6.2",
+      "dotenv": "^16.3.1",
+      "node-cron": "^3.0.3"
+    },
+    "devDependencies": {
+      "@types/node": "^20.10.4",
+      "@types/node-cron": "^3.0.11",
+      "nodemon": "^3.0.2",
+      "ts-node": "^10.9.2",
+      "typescript": "^5.3.3"
+    },
+    "engines": {
+      "node": ">=18.0.0"
+    }
+  }

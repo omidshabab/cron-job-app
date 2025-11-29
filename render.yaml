@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: cron-job-app
+    env: node
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3000
+      - key: TARGET_URL
+        value: https://jsonplaceholder.typicode.com/posts/1
+      - key: REQUEST_TIMEOUT
+        value: 10000
+      - key: ENABLE_LOGGING
+        value: true
